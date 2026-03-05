@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic-settings
+pytest
+httpx
+numpy
+pandas
+timesfm[torch]
+huggingface_hub
+google-genai
+streamlit
+plotly
+streamlit-autorefresh
